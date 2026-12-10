@@ -1,0 +1,52 @@
+writes:
+- at: '2026-12-10T17:22:31Z'
+  by: live-tasks@shaheenks.altostrat.com
+  action: create_feature
+  system: jira
+  artifact: features/F-20261210-task-due-dates-and-urgency-based-orderin/feature.md
+  artifact_commit: 4a970f4dac3fef2f68da1ea469d83f48207298fb
+  approved_by: live-tasks@shaheenks.altostrat.com
+  results:
+    project: LIVE
+    site: https://shaheenks.atlassian.net
+    stories:
+    - LIVE-3
+    - LIVE-4
+    - LIVE-5
+    - LIVE-6
+    reused: []
+    epic_created: true
+    epic: LIVE-1
+    feature: LIVE-2
+    estimate: S
+    story_points:
+      LIVE-3: 2
+      LIVE-4: 2
+      LIVE-5: 3
+      LIVE-6: 3
+- at: '2026-12-10T17:22:35Z'
+  by: live-tasks@shaheenks.altostrat.com
+  action: targets
+  system: repositories
+  results:
+    repositories:
+    - agentic-sdlc-demo/live-tasks-app
+- at: '2026-12-10T17:36:43Z'
+  by: live-tasks@shaheenks.altostrat.com
+  action: link_design
+  system: jira
+  artifact: features/F-20261210-task-due-dates-and-urgency-based-orderin/design.md
+  artifact_commit: 6cb0066e3f197a1caa70d8f90d8511132e9c34cf
+  approved_by: live-tasks@shaheenks.altostrat.com
+  results:
+    feature: LIVE-2
+    url: https://github.com/agentic-sdlc-demo/live-tasks-control/blob/agentic-sdlc/feature/F-20261210-task-due-dates-and-urgency-based-orderin/features/F-20261210-task-due-dates-and-urgency-based-orderin/design.md
+- at: '2026-12-10T17:47:48Z'
+  by: live-tasks@shaheenks.altostrat.com
+  action: feature_pull_request
+  system: control
+  results:
+    pull_request: 1
+    url: https://github.com/agentic-sdlc-demo/live-tasks-control/pull/1
+    branch: agentic-sdlc/feature/F-20261210-task-due-dates-and-urgency-based-orderin
+    base: main
